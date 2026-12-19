@@ -1,0 +1,76 @@
+.hr-badge {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    font-size: 12px;
+    border-radius: 20px;
+    padding: 3px 9px;
+    font-weight: 600;
+    background-color: var(--soft, #2b2838);
+    color: var(--muted, #bbb6cd);
+    white-space: nowrap;
+}
+.hr-badge::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 9px;
+    background: currentColor;
+}
+.hr-badge.green {
+    background: #203d36;
+    color: var(--green, #89f4c4);
+}
+.hr-badge.green::before {
+    background: var(--green, #89f4c4);
+}
+.hr-badge.amber {
+    color: var(--amber, #ffcf74);
+    background: #473523;
+}
+.hr-badge.amber::before {
+    background: var(--amber, #ffcf74);
+}
+.hr-badge.red {
+    color: var(--red, #ff9aaf);
+    background: #492836;
+}
+.hr-badge.blue {
+    color: var(--accent, #cdb6ff);
+    background: var(--selected, #48356a);
+}
+.hr-game-tile,
+.hr-avatar {
+    display: inline-grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    color: white;
+    flex-shrink: 0;
+}
+.hr-avatar {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--ink, #161519);
+    background: var(--yellow, #ffdc39);
+    border-radius: 50%;
+}
+.hr-text-search {
+    flex: 1 1 245px;
+    min-width: 0;
+    position: relative;
+}
+.hr-text-search input {
+    width: 100%;
+    box-sizing: border-box;
+    padding-left: 36px;
+}
+.hr-text-search svg {
+    pointer-events: none;
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted, #bbb6cd);
+}

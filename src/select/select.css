@@ -1,0 +1,95 @@
+/* Keep the OS picker on touch devices and browsers without customizable selects. */
+select.hoprift-select:where(:not([multiple]):not([size])) {
+    appearance: none;
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 100%;
+    min-height: var(--select-height, 34px);
+    padding: 5px 32px 5px 12px;
+    color: var(--text, #faf8ff);
+    background-color: var(--field, #17161f);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23bbb6cd' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-position: right 10px center;
+    background-repeat: no-repeat;
+    background-size: 14px;
+    border: 1px solid var(--line, #403b50);
+    border-radius: 18px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-overflow: ellipsis;
+    cursor: pointer;
+}
+select.hoprift-select:enabled:hover,
+select.hoprift-select:focus-visible {
+    border-color: var(--brand, var(--purple, #a885ff));
+}
+select.hoprift-select:focus-visible {
+    outline: 2px solid var(--brand, var(--purple, #a885ff));
+    outline-offset: 2px;
+}
+select.hoprift-select:disabled {
+    opacity: 0.65;
+    cursor: default;
+}
+@media (pointer: fine) and (forced-colors: none) {
+    @supports (appearance: base-select) {
+        select.hoprift-select:where(:not([multiple]):not([size])),
+        select.hoprift-select:where(:not([multiple]):not([size]))::picker(select) {
+            appearance: base-select;
+        }
+        select.hoprift-select:where(:not([multiple]):not([size])) {
+            display: inline-flex;
+            align-items: center;
+        }
+        select.hoprift-select::picker-icon {
+            display: none;
+        }
+        select.hoprift-select::picker(select) {
+            box-sizing: border-box;
+            margin-block: 5px;
+            padding: 5px;
+            max-width: calc(100vw - 16px);
+            max-height: min(60vh, 420px);
+            overflow: auto;
+            color: var(--text, #faf8ff);
+            background: var(--surface, #211f2b);
+            border: 1px solid var(--line, #403b50);
+            border-radius: 14px;
+            box-shadow: 0 8px 26px #0006;
+        }
+        select.hoprift-select option {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 8px 10px;
+            border-radius: 9px;
+            overflow-wrap: anywhere;
+            white-space: normal;
+            cursor: pointer;
+        }
+        select.hoprift-select option::checkmark {
+            order: 1;
+            margin-inline-start: auto;
+        }
+        select.hoprift-select option:checked {
+            color: var(--brand, var(--purple, #a885ff));
+        }
+        select.hoprift-select option:enabled:hover,
+        select.hoprift-select option:focus-visible {
+            background: var(--selected, #48356a);
+            color: var(--text, #faf8ff);
+        }
+        select.hoprift-select option:disabled {
+            color: var(--muted, #bbb6cd);
+            cursor: default;
+        }
+    }
+}
+@media (forced-colors: active) {
+    select.hoprift-select:where(:not([multiple]):not([size])) {
+        appearance: auto;
+        background-image: none;
+    }
+}

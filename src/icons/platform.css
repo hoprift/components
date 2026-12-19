@@ -1,0 +1,11 @@
+:where(.hoprift-platform-icon) {
+    display: inline-block;
+    vertical-align: middle;
+    flex: none;
+    width: 1em;
+    aspect-ratio: 1;
+    background: url('./pricing.png') no-repeat 0 0 / 200% 200%;
+}
+.hoprift-platform-icon[data-art="rocket"] { background-position: 100% 0 }
+.hoprift-platform-icon[data-art="crown"] { background-position: 0 100% }
+.hoprift-platform-icon[data-art="coin"] { background-position: 100% 100% }

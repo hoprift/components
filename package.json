@@ -1,0 +1,42 @@
+{
+  "name": "@hoprift/components",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "files": [
+    "src"
+  ],
+  "exports": {
+    "./studio": "./src/studio/index.ts",
+    "./theme.css": "./src/studio/theme.css",
+    "./charts": "./src/charts/index.tsx",
+    "./primitives": "./src/primitives/index.tsx",
+    "./select": "./src/select/index.tsx",
+    "./select.css": "./src/select/select.css",
+    "./core.css": "./src/studio/player-avatar.css",
+    "./avatar": "./src/studio/PlayerAvatar.tsx",
+    "./icons/ops": "./src/icons/ops.tsx",
+    "./icons/studio": "./src/icons/studio.tsx",
+    "./icons/platform": "./src/icons/platform.tsx"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "sync": "node scripts/sync.mjs",
+    "dev": "vite --host 127.0.0.1 --port 5208 --strictPort"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}

@@ -1,0 +1,15 @@
+:root {
+    --ink:#161519;
+    --yellow:#ffdc39;
+    --purple:#a885ff;
+    color-scheme:dark;
+    --paper:#131219;
+    --surface:#211f2b;
+    --field:#17161f;
+    --line:#403b50;
+    --muted:#bbb6cd;
+    --text:#faf8ff;
+    --selected:#48356a;
+    --shadow:#0b0a10;
+    --display:'Archivo Black',sans-serif;
+}

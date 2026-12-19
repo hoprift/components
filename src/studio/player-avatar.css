@@ -1,0 +1,8 @@
+.player-avatar {
+    display:grid; place-items:center; flex:none; width:30px; aspect-ratio:1;
+    background:var(--yellow); border-radius:50%; border:1px solid var(--ink); color:var(--ink)
+}
+.player-avatar[data-color=pink] { --yellow:#ff8baa }
+.player-avatar[data-color=mint] { --yellow:#89f4c4 }
+.player-avatar[data-color=violet] { --yellow:var(--purple) }
+.player-avatar svg { width:64%; height:64%; stroke-linecap:round }
