@@ -1,3 +1,5 @@
+![Hoprift Components — Shared UI for Studio, Platform and Ops](docs/images/components.svg)
+
 # Hoprift Components
 
 Shared UI for Studio, Platform and Ops. Studio supplies the default dark theme. Import only the entry points needed by your app. React 19 and React DOM are supplied by the host. The source package targets TypeScript-aware bundlers such as Vite.
